@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "fusspfleger_styles",
+  "version": "${version}",
+  "name": "Fusspfleger Styles",
+  "description": "Drop protection, dropped loot styles, kill/mace/totem effects, handheld item size, dropped item scale and totem pop size.",
+  "authors": ["Fusspfleger"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.fusspfleger.styles.FusspflegerStylesClient"]
+  },
+  "mixins": [
+    "fusspfleger_styles.core.mixins.json",
+    "fusspfleger_styles.loot.mixins.json",
+    "fusspfleger_styles.hand.mixins.json",
+    "fusspfleger_styles.totem.mixins.json",
+    "fusspfleger_styles.effects.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
